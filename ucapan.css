@@ -1,8 +1,8 @@
 body {
-  background-color: pink;
+  background-color: pink !important;
   text-align: center;
   padding: 20px;
-  box-sizing: border-box;
+  box-sizing: border-boxoke;
 }
 
 h2 {
